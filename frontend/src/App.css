@@ -1,0 +1,99 @@
+.App {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.logo {
+    display: block;
+    width: 80px;
+    margin: 0 auto 12px auto;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 32px;
+}
+
+h2 {
+    font-size: 1.15rem;
+    margin-bottom: 14px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 36px;
+}
+
+form label {
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+form input {
+    padding: 9px 11px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.9rem;
+}
+
+form input:focus {
+    outline: none;
+    border-color: #666;
+}
+
+form button {
+    padding: 9px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    margin-top: 4px;
+}
+
+form button:hover {
+    background: #555;
+}
+
+#age-filter {
+    padding: 6px 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    margin-left: 8px;
+    margin-bottom: 16px;
+}
+
+.quotes-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.quote-card {
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.quote-message {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.quote-author {
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.quote-date {
+    font-size: 0.75rem;
+    color: #888;
+    margin-top: 2px;
+}

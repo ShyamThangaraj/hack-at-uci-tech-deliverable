@@ -8,7 +8,7 @@ function QuoteCard({name, message, time}){
     return (
         <div className = "quote-card">
             <p className="quote-message">{message}</p>
-            <p classname="quote-author">{name}</p>
+            <p className="quote-author">{name}</p>
             <p className="quote-date">{date}</p>
         </div>
     );
