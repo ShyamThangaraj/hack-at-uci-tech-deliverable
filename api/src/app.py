@@ -1,5 +1,5 @@
 from contextlib import asynccontextmanager
-from datetime import datetime
+from datetime import datetime, timedelta
 from typing import AsyncIterator
 
 from fastapi import FastAPI, Form, status
@@ -44,7 +44,34 @@ def post_message(name: str = Form(), message: str = Form()) -> RedirectResponse:
     database["quotes"].append(quote)
 
     # You may modify the return value as needed to support other functionality
-    return RedirectResponse("/", status.HTTP_303_SEE_OTHER)
+    return quote
 
 
 # TODO: add another API route with a query parameter to retrieve quotes based on max age
+@app.get("/quotes")
+def get_quotes(age: str = "all"):
+    "Gets quotes, optionally filtered by max age"
+    quotes = database["quotes"]
+
+    if age == "all":
+        return quotes
+
+    age_map = {
+        "week": 7,
+        "month": 30,
+        "year": 365,
+    }
+
+    if age not in age_map:
+        return quotes
+
+    days = age_map[map]
+
+    cutoff = datetime.now() - timedelta(days=days)
+
+    filtered = [
+        quote for quote in quotes
+        if datetime.fromisformat(quote["time"]) >= cutoff
+    ]
+
+    return filtered
