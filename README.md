@@ -14,7 +14,7 @@ deliverable. Please follow the instructions below.
 Clone this repository to your local machine by running the command below:
 
 ```bash
-git clone https://github.com/HackAtUCI/tech-deliverable.git
+https://github.com/ShyamThangaraj/hack-at-uci-tech-deliverable.git
 ```
 
 If you are unfamiliar with `git`, we recommend that you become familiar
