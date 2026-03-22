@@ -1,6 +1,7 @@
 import "./App.css";
 import {useState, useEffect} from "react";
 import QuoteCard from "./QuoteCard";
+import quotebookLogo from "./quotebook.png";
 
 function App() {
 	const [quotes, setQuotes] = useState([]);
@@ -34,6 +35,7 @@ function App() {
 	return (
 		<div className="App">
 			{/* TODO: include an icon for the quote book */}
+			<img src={quotebookLogo} alt="Quotebook logo" className="logo"/>
 			<h1>Hack at UCI Tech Deliverable</h1>
 
 			<h2>Submit a quote</h2>

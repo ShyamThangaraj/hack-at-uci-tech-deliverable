@@ -65,13 +65,13 @@ def get_quotes(age: str = "all"):
     if age not in age_map:
         return quotes
 
-    days = age_map[map]
+    days = age_map[age]
 
     cutoff = datetime.now() - timedelta(days=days)
 
     filtered = [
         quote for quote in quotes
-        if datetime.fromisformat(quote["time"]) >= cutoff
+        if datetime.fromisoformat(quote["time"]) >= cutoff
     ]
 
     return filtered
