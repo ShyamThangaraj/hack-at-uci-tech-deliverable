@@ -7,6 +7,8 @@ deliverable. Please follow the instructions below.
 
 ## Setup
 
+**Note:** Make sure to create the virtual environment in the project root, not inside the `api/` folder. Creating it inside `api/` causes uvicorn's hot reload to detect changes in the venv and restart endlessly.
+
 ### Cloning
 
 Clone this repository to your local machine by running the command below:
